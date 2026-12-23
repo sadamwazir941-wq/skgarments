@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#134e4a"/></linearGradient><linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#ccfbf1"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#bg)"/>
+<circle cx="120" cy="140" r="90" fill="#f59e0b" opacity=".25"/><circle cx="700" cy="820" r="130" fill="#f59e0b" opacity=".2"/>
+<path d="M400 150 L520 205 L640 360 L560 430 L560 850 L240 850 L240 430 L160 360 L280 205 Z" fill="url(#cloth)" stroke="#f59e0b" stroke-width="10"/>
+<path d="M340 165 Q400 235 460 165 L440 330 L360 330 Z" fill="#0f766e"/>
+<line x1="400" y1="330" x2="400" y2="820" stroke="#0f766e" stroke-width="6"/>
+<circle cx="400" cy="390" r="12" fill="#f59e0b"/><circle cx="400" cy="470" r="12" fill="#f59e0b"/><circle cx="400" cy="550" r="12" fill="#f59e0b"/><circle cx="400" cy="630" r="12" fill="#f59e0b"/>
+<rect x="240" y="780" width="320" height="28" fill="#f59e0b"/>
+<text x="400" y="930" text-anchor="middle" font-family="Arial" font-size="54" font-weight="bold" fill="#ffffff">ASIM</text>
+<text x="400" y="70" text-anchor="middle" font-family="Arial" font-size="34" letter-spacing="6" fill="#fde68a">SK GARMENTS</text>
+</svg>
